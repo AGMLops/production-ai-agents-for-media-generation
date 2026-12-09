@@ -1,0 +1,30 @@
+{
+  "gpu": "Tesla T4",
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+  "size": "512x512",
+  "steps": 20,
+  "startup_s": 0.0,
+  "load_s": 67.2,
+  "gen_times_s": [
+    24.397,
+    12.556,
+    13.001,
+    13.539,
+    14.007,
+    13.775,
+    13.472,
+    13.295,
+    13.289,
+    13.354
+  ],
+  "median_gen_s": 13.413,
+  "peak_vram_gb": 8.1,
+  "price_per_hour_usd": 0.35,
+  "price_source": "Google Cloud Compute Engine NVIDIA T4 on-demand, $0.35/GPU-hour (us-west), https://cloud.google.com/products/compute/gpus-pricing, checked 2026-12-09; GPU only, run was on free Kaggle",
+  "platform": "Kaggle Notebook, GPU T4 x2 (one T4 used)",
+  "note": "startup_s not measured (Kaggle session start); fixed time = model load only",
+  "fixed_cost_usd": 0.006533,
+  "cost_per_asset_marginal_usd": 0.001304,
+  "cost_per_asset_at_n1000_usd": 0.001311
+}
