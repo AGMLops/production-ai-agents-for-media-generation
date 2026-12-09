@@ -1,10 +1,14 @@
 """HW1: generate the 10 daily news stickers on a Sana Endpoint and measure the cost.
 
-Usage (from the repo root, after the Endpoint shows RUNNING):
-    uv run python hw1/generate.py --startup-s 95 --price-per-hour 1.55
+Usage (from the repo root), the simple way:
+    1. Click Create on the Sana template, copy the URL and token.
+    2. Right away run:  uv run python hw1/generate.py --price-per-hour 1.55
+       The script polls until the model answers, so the measured wait covers
+       startup + model load together (the fixed time F needs both).
 
---startup-s       seconds from clicking Create until the Endpoint was RUNNING (watch the console)
 --price-per-hour  the price your GPU paid: preemptible L40S in your region, https://nebius.com/prices
+--startup-s       optional: extra seconds that passed before you started the script
+                  (e.g. 30 if you started it 30 s after clicking Create). Default 0.
 
 URL and token come from 01-consistent-media-generation-on-serverless-gpus/code/.env
 (the course notebook saves them there; asked once with a hidden prompt otherwise).
@@ -30,7 +34,7 @@ OUT = HERE / "out"  # ignored by git: raw PNGs stay local
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--startup-s", type=float, required=True)
+    ap.add_argument("--startup-s", type=float, default=0.0)
     ap.add_argument("--price-per-hour", type=float, required=True)
     ap.add_argument("--n", type=int, default=1000)
     ap.add_argument("--size", default="1024x1024")
@@ -41,8 +45,8 @@ def main():
 
     t0 = time.perf_counter()
     common.wait_ready(base, token)
-    load_s = time.perf_counter() - t0  # upper bound: time we waited for the model to answer
-    print(f"Model ready after {load_s:.1f} s of waiting")
+    load_s = time.perf_counter() - t0  # startup + model load, if started right after Create
+    print(f"Endpoint ready after {load_s:.1f} s (startup + model load)")
 
     gen = ImageGenerator(base, token)
     times = []
@@ -62,8 +66,8 @@ def main():
         "measured_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "model": gen.model,
         "size": args.size,
-        "startup_s": args.startup_s,
-        "load_s": round(load_s, 1),
+        "startup_before_script_s": args.startup_s,
+        "startup_plus_load_s": round(load_s, 1),
         "gen_times_s": times,
         "median_gen_s": round(median_s, 3),
         "price_per_hour_usd": args.price_per_hour,
