@@ -1,45 +1,88 @@
 {
-  "idea": "Political news of the day as a Telegram sticker: one cartoon sticker per day, minimal text (date only)",
+  "idea": "Political news of the day as a Telegram sticker: exactly 1 day = 1 sticker, 10 consecutive days (30.11-09.12.2026), cartoon, date as the only text",
   "style": "cartoon caricature sticker of Donald Trump, oversized head, swept golden hair, orange tan, navy suit, long red tie, bold black outlines, flat vibrant colors, thick white sticker border, plain white background, centered, full body, expressive face, no text",
   "seed": 42,
-  "note": "Dates marked approx come from news roundups for Nov 30 - Dec 3; verify against the source before posting.",
+  "note": "date_approx=true: story taken from a multi-day roundup (Nov 30 - Dec 3); verify the exact date before posting.",
   "stickers": [
-    {"id": "01-tariffs", "caption": "30.11", "date_approx": true,
-     "headline": "New tariffs proposed on 14 major trading partners",
-     "scene": "slamming a giant rubber stamp down onto a small world globe, determined face"},
-    {"id": "02-shh", "caption": "01.12", "date_approx": true,
-     "headline": "Federal contractors told to notify White House before sharing info with Congress",
-     "scene": "holding a finger to his lips saying shush, a padlock on a small mailbox next to him"},
-    {"id": "03-gdp", "caption": "01.12", "date_approx": true,
-     "headline": "Trump demands investigation into pre-election GDP data",
-     "scene": "squinting through a huge magnifying glass at a giant bar chart, suspicious"},
-    {"id": "04-superintelligence", "caption": "02.12", "date_approx": true,
-     "headline": "Trump says 'Super Intelligence' should replace the term 'AI'",
-     "scene": "proudly presenting a glowing cartoon robot brain wearing a tiny golden crown"},
-    {"id": "05-flood", "caption": "02.12", "date_approx": true,
-     "headline": "'Act of God' floods a DC golf course",
-     "scene": "standing ankle-deep in a flooded golf green under an umbrella, golf ball floating, looking up at the sky with a shrug"},
-    {"id": "06-bloom", "caption": "03.12", "date_approx": true,
-     "headline": "White House Christmas theme 'America in Bloom' unveiled",
-     "scene": "wearing a flower garland, standing next to a Christmas tree covered in blooming flowers, delighted"},
-    {"id": "07-chips", "caption": "04.12", "date_approx": false,
-     "headline": "Trump at Arizona chip factory groundbreaking",
-     "scene": "wearing a yellow hard hat, holding a golden shovel in one hand and a giant shiny microchip in the other"},
-    {"id": "08-ratecut", "caption": "06.12", "date_approx": false,
-     "headline": "Trump calls for a 'giant' rate cut before the Fed meeting",
-     "scene": "holding enormous scissors cutting a big red arrow chart in half, shouting"},
-    {"id": "09-shutdown", "caption": "08.12", "date_approx": false,
-     "headline": "Shutdown threat: troops pullout and Ukraine aid as bargaining chips",
-     "scene": "hand on a giant light switch next to a small cartoon Capitol dome, sly grin, poker chips in the other hand"},
-    {"id": "10-deadline", "caption": "11.12", "date_approx": false,
-     "headline": "Stopgap funding deadline Dec 11",
-     "scene": "staring nervously at a huge ticking alarm clock, sweating, tie flying"}
-  ],
-  "sources": [
-    "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting",
-    "https://www.pbs.org/newshour/politics/watch-live-trump-speaks-at-arizona-computer-chip-factory-groundbreaking-in-wake-of-nvidia-scrutiny",
-    "https://www.aljazeera.com/news/2026/12/8/us-shutdown-threat-can-trump-pull-troops-globally-cut-ukraine-aid",
-    "https://www.democracynow.org/2026/11/30/headlines",
-    "https://www.thepoliticsbar.com/p/news-on-tap-for-monday-nov-30-2026"
+    {
+      "id": "2026-11-30",
+      "caption": "30.11",
+      "date_approx": true,
+      "headline": "New tariffs proposed on 14 major trading partners",
+      "scene": "slamming a giant rubber stamp down onto a small world globe, determined face",
+      "source": "https://www.democracynow.org/2026/11/30/headlines"
+    },
+    {
+      "id": "2026-12-01",
+      "caption": "01.12",
+      "date_approx": true,
+      "headline": "Federal contractors told to notify the White House before sharing info with Congress",
+      "scene": "holding a finger to his lips saying shush, a padlock on a small mailbox next to him",
+      "source": "https://www.thepoliticsbar.com/p/news-on-tap-for-monday-nov-30-2026"
+    },
+    {
+      "id": "2026-12-02",
+      "caption": "02.12",
+      "date_approx": false,
+      "headline": "Trump barrels into December with the same aggressive messaging after the midterm losses",
+      "scene": "shouting into a huge megaphone, completely unfazed, tiny storm cloud above his head",
+      "source": "http://www.rollcall.com/2026/12/02/trump-barrels-into-december-with-same-aggressive-messaging"
+    },
+    {
+      "id": "2026-12-03",
+      "caption": "03.12",
+      "date_approx": true,
+      "headline": "'Act of God' floods a DC golf course",
+      "scene": "standing ankle-deep in a flooded golf green under an umbrella, golf ball floating, looking up at the sky with a shrug",
+      "source": "https://www.democracynow.org/2026/11/30/headlines"
+    },
+    {
+      "id": "2026-12-04",
+      "caption": "04.12",
+      "date_approx": false,
+      "headline": "Trump at Arizona chip factory groundbreaking",
+      "scene": "wearing a yellow hard hat, holding a golden shovel in one hand and a giant shiny microchip in the other",
+      "source": "https://www.pbs.org/newshour/politics/watch-live-trump-speaks-at-arizona-computer-chip-factory-groundbreaking-in-wake-of-nvidia-scrutiny"
+    },
+    {
+      "id": "2026-12-05",
+      "caption": "05.12",
+      "date_approx": false,
+      "headline": "Trump refers to the already-held midterms as upcoming",
+      "scene": "staring confused at a wall calendar, scratching his head, holding a ballot box",
+      "source": "https://politicalwire.com/2026/12/05/trump-refers-to-2026-midterms-as-upcoming/"
+    },
+    {
+      "id": "2026-12-06",
+      "caption": "06.12",
+      "date_approx": false,
+      "headline": "Trump calls for a 'giant' rate cut before the Fed meeting",
+      "scene": "holding enormous scissors cutting a big red arrow chart in half, shouting",
+      "source": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting"
+    },
+    {
+      "id": "2026-12-07",
+      "caption": "07.12",
+      "date_approx": false,
+      "headline": "Neoclassical columns rendering for the Kennedy Center was 'only a concept'",
+      "scene": "unrolling a big blueprint showing white greek columns, winking",
+      "source": "https://www.yahoo.com/news/articles/today-top-stories-december-7-233000726.html"
+    },
+    {
+      "id": "2026-12-08",
+      "caption": "08.12",
+      "date_approx": false,
+      "headline": "Shutdown threat: troop pullout and Ukraine aid as bargaining chips",
+      "scene": "hand on a giant light switch next to a small cartoon Capitol dome, sly grin, poker chips in the other hand",
+      "source": "https://www.aljazeera.com/news/2026/12/8/us-shutdown-threat-can-trump-pull-troops-globally-cut-ukraine-aid"
+    },
+    {
+      "id": "2026-12-09",
+      "caption": "09.12",
+      "date_approx": false,
+      "headline": "Trump heads to Mar-a-Lago for a 23-day stay",
+      "scene": "happily dragging a big suitcase with golf clubs sticking out, palm tree and sun behind him",
+      "source": "https://www.democracynow.org/2026/12/9/headlines"
+    }
   ]
 }
