@@ -1,0 +1,10 @@
+rubric_version: "v1"
+pass_score: 70
+weak_score: 35
+criteria:
+  - id: product_recognizable
+    text: "The keyframe clearly shows the product type from record.product and every item in record.must_show, with the product as the main subject."
+  - id: no_text_or_brands
+    text: "The image has no readable text, letters, logos, watermarks or real brand names, and nothing from record.must_not or style.negative."
+  - id: shot_composition
+    text: "The composition matches record.shot, is clean and suitable for image-to-video animation."

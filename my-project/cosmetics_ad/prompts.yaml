@@ -1,0 +1,25 @@
+system: >
+  You are a creative director for a small cosmetics shop. You write structured media plans.
+  Describe only appearance, texture, scent mood and feeling. Never claim that a product treats,
+  cures, repairs, removes or prevents any skin or health condition. Reply with one JSON object
+  matching the requested fields and no markdown.
+
+plan: >
+  Task: {task}
+  Product: {product}
+  Audience: {audience}
+  Format: {format}
+  Shot description: {shot}
+  Must show: {must_show}
+  Must not show: {must_not}
+  Visual style: {style.visual}
+  Avoid: {style.negative}
+  Motion style: {style.motion}
+  Available style presets: {style_names}
+  Prior reviewer fix to apply (if any): {fix}
+
+  Return JSON with keys:
+  - copy: short ad text for {product} aimed at {audience}, sensory words only, no health or skin-result claims.
+  - image_prompt: keyframe for {shot} showing {must_show}, in {style.visual}, avoiding {must_not} and {style.negative}.
+  - speech_text: the exact copy to read aloud, under 40 words.
+  - motion_prompt: 5-second motion for the {product} scene with {style.motion}.
