@@ -143,13 +143,13 @@ Mon 21 - Sun 27 Dec 2026 · Measure → Improve → Understand → Decide
 
 ### [Capstone Project](/projects)
 
-A multimodal agent using at least two GPU media models, shared publicly and running on Nebius Serverless AI. You write the proposal in Module 1 and submit the project by **Fri 15 Jan 2027**, then review your peers' projects.
+Choose the Standard track to follow the course modules or the Research track to run a media generation experiment. In both tracks, generate media on Nebius Serverless AI and share your work publicly. Write your proposal in Module 1. Submit your project by Fri 15 Jan 2027 and then review your peers' projects.
 
 <p align="center">
   <img src="images/capstone-requirements.png" alt="Capstone requirements: an agent with 2+ tools, an async GPU workload, assets in object storage, an eval suite, tracing, an SLO, a cost report, and proof that a killed run resumes without redoing finished work" width="100%">
 </p>
 
-Your project needs:
+For the Standard track, use at least two GPU media models and include the following.
 
 * An agent with 2+ tools
 * An async GPU workload
@@ -160,7 +160,7 @@ Your project needs:
 * A cost report
 * Proof that a killed run resumes without redoing finished work
 
-Ideas: a marketing studio, podcast producer, video localization, storybook generator, product ad agent or paper-to-explainer video.
+Explore [capstone ideas and AI prompts](projects/ideas.md) to choose a problem.
 
 Already have an idea? Tell us what you're building, and [apply](https://datatalks.club/courses/production-ai-agents-generative-media#register).
 

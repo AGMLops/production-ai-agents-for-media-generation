@@ -1,15 +1,17 @@
 # Capstone Project: Production Multimodal Agent
 
-Build a production multimodal agent and share it publicly. The capstone starts in Module 1 and has its first submission deadline on **15 Jan 2027**.
+Build a project that generates media and share it publicly. The capstone starts in Module 1. Submit your first attempt by 15 Jan 2027.
 
 ## Two tracks
 
-Pick one track for your capstone. Both tracks have the same two core criteria: the project runs on **Nebius Serverless AI** and it **generates media** (image, video or audio). Both are open-source and shared publicly.
+Pick one track for your capstone. In both tracks, run your project on Nebius Serverless AI and generate media (images, audio or video). Share your work publicly as open source.
 
-* **Standard track**: a project that follows the course modules. It meets the requirements below.
-* **Research track**: a more ambitious project built around experiments, for example optimising the media models you use. You have more freedom in how you build it, but it still runs on Nebius Serverless AI and generates media.
+* In the Standard track, follow the course modules and meet the [Standard requirements](#standard-requirements).
+* In the Research track, design your project around an experiment. For example, measure how model optimisation affects generation cost and quality. The course team still needs to confirm which Standard requirements you can relax in the Research track and whether reviewers will use a separate rubric.
 
-## Requirements
+Use the [project ideas and AI prompts](ideas.md) to choose a problem before the [16 December Live Q&A](https://datatalks.club/events/475/production-ai-agents-live-qa-16-december-2026).
+
+## Standard requirements
 
 * A production multimodal agent that uses **at least 2 GPU media models** (any combination of image, video, audio)
 * An **async workload**: the agent orchestrates long-running GPU jobs (job IDs, state persistence, resume — not blocking calls)
@@ -26,8 +28,7 @@ Bring your own records: a CSV or JSONL file with an id column. Records go in, ge
 
 ## Review
 
-* Capstones are **peer-reviewed** against an 11-area rubric (covering the problem description, the system and agent layers, image, audio and video generation, plus cost, reliability, observability, reproducibility and presentation)
-* To pass, submit your project, review peers, and share your work publicly
+For Standard capstones, use the [11-area peer-review rubric](#peer-review-rubric). To pass, submit your project, earn a sufficient total score, review your peers' projects and share your work publicly.
 
 ## Timeline
 
@@ -40,13 +41,13 @@ Bring your own records: a CSV or JSONL file with an id column. Records go in, ge
 
 ## Peer-review rubric
 
-Peers score each area 0, 1 or 2.
+Peers score each area from 0 to 2. They award 0 points for each media type you leave out. Full marks across all areas, including image, audio and video generation, give you 22 points. You can pass with fewer than three media types if you earn a sufficient total score and meet the other passing requirements.
 
 **Problem description**
 
-* 0: The problem is not described.
-* 1: The problem is described briefly, but it is not clear who the user is or what the generated media is for.
-* 2: The problem is described clearly: who the user is, what media each run produces and why it matters.
+* 0: The submission gives no problem description.
+* 1: The submission describes the problem, but leaves the intended audience or the purpose of the media unclear.
+* 2: The submission explains who needs the media, what each run produces and what that media helps them do.
 
 **System**
 
@@ -62,21 +63,21 @@ Peers score each area 0, 1 or 2.
 
 **Image generation**
 
-* 0: No GPU image model is used.
-* 1: A GPU image model is used, but generated images are missing or are not stored in object storage.
-* 2: A GPU image model generates images for the run, and they are stored in object storage.
+* 0: The project uses no GPU image model.
+* 1: The project uses a GPU image model, but the run has no generated images in object storage.
+* 2: The project uses a GPU image model to generate images for the run and saves them in object storage.
 
 **Audio generation**
 
-* 0: No GPU audio model is used.
-* 1: A GPU audio model is used, but generated audio is missing or is not stored in object storage.
-* 2: A GPU audio model generates audio for the run, and it is stored in object storage.
+* 0: The project uses no GPU audio model.
+* 1: The project uses a GPU audio model, but the run has no generated audio in object storage.
+* 2: The project uses a GPU audio model to generate audio for the run and saves it in object storage.
 
 **Video generation**
 
-* 0: No GPU video model is used.
-* 1: A GPU video model is used, but generated videos are missing or are not stored in object storage.
-* 2: A GPU video model generates videos for the run, and they are stored in object storage.
+* 0: The project uses no GPU video model.
+* 1: The project uses a GPU video model, but the run has no generated videos in object storage.
+* 2: The project uses a GPU video model to generate videos for the run and saves them in object storage.
 
 **Cost**
 
