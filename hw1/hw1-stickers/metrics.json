@@ -1,0 +1,23 @@
+{
+  "gpu": "Tesla T4",
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+  "size": "512x512",
+  "steps": 20,
+  "startup_s": 0.0,
+  "load_s": 67.2,
+  "gen_times_s": [
+    24.397,
+    12.556,
+    13.001,
+    13.539,
+    14.007,
+    13.775,
+    13.472,
+    13.295,
+    13.289,
+    13.354
+  ],
+  "median_gen_s": 13.413,
+  "peak_vram_gb": 8.1
+}
