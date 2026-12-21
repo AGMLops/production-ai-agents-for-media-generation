@@ -81,8 +81,9 @@ def write_shard(path: Path, rows: list[Order]) -> None:
 class SpotBatch:
     """Submit the course worker and read its outputs from one run folder."""
 
-    def __init__(self, bucket: str, worker: str = WORKER_IMAGE, *, run_id: str) -> None:
+    def __init__(self, bucket: str, worker: str = WORKER_IMAGE, *, run_id: str, spot_policy_id: str | None = None) -> None:
         """Read the CLI project, verify bucket access over S3 and create the local run folder."""
+        self.spot_policy_id = spot_policy_id
         self.profile = cli("profile", "current")
         self.project = cli("config", "get", "parent-id")
         self.subnet = os.getenv("NEBIUS_SUBNET_ID")
@@ -172,7 +173,7 @@ class SpotBatch:
             "--platform", PLATFORM,
             "--preset", PRESET,
             "--preemptible",
-            "--follows-spot-price",
+            *(["--spot-pricing-policy-id", self.spot_policy_id] if self.spot_policy_id else ["--follows-spot-price"]),
             "--disk-size", DISK_SIZE,
             "--timeout", JOB_TIMEOUT,
             "--restart-policy", "never",

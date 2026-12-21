@@ -1,0 +1,50 @@
+[
+  {
+    "id": "aijob-e00sz77yje13w7bfq2",
+    "name": "hw3-dec21b-first",
+    "state": "CANCELLED",
+    "created": "2026-12-21T14:10:27.613357Z",
+    "finished": "2026-12-21T14:19:20.041335Z",
+    "seconds": 532.427978
+  },
+  {
+    "id": "aijob-e00wn2qqzhr5a6cq20",
+    "name": "hw3-dec21b-resume",
+    "state": "COMPLETED",
+    "created": "2026-12-21T14:19:24.431110Z",
+    "finished": "2026-12-21T14:26:26.145544211Z",
+    "seconds": 421.714434
+  },
+  {
+    "id": "aijob-e00xh6jg98tjd8bazf",
+    "name": "hw3-dec21b-b2",
+    "state": "COMPLETED",
+    "created": "2026-12-21T14:26:54.272439Z",
+    "finished": "2026-12-21T14:34:07.839969459Z",
+    "seconds": 433.56753
+  },
+  {
+    "id": "aijob-e00t6sf73676fksv0d",
+    "name": "hw3-dec21b-b3",
+    "state": "COMPLETED",
+    "created": "2026-12-21T14:34:41.706280Z",
+    "finished": "2026-12-21T14:41:58.858959285Z",
+    "seconds": 437.152679
+  },
+  {
+    "id": "aijob-e00k5zcc6n3qnvx9ga",
+    "name": "hw3-dec21b-b4",
+    "state": "COMPLETED",
+    "created": "2026-12-21T14:42:27.196559Z",
+    "finished": "2026-12-21T14:49:32.996642077Z",
+    "seconds": 425.800083
+  },
+  {
+    "id": "aijob-e00mstdmmp312tynqs",
+    "name": "hw3-dec21b-review",
+    "state": "COMPLETED",
+    "created": "2026-12-21T14:50:08.744719Z",
+    "finished": "2026-12-21T14:57:14.728136828Z",
+    "seconds": 425.983417
+  }
+]

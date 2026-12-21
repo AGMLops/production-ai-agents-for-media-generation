@@ -1,0 +1,1602 @@
+[
+  {
+    "id": "k01",
+    "sha256": "ab740bb2a3d9678c0c0d5fd9405b8ee6d27e6c29ebffa30d0fa58c28b23fc604",
+    "verdict": "PASS",
+    "response": "PASS. Telescope clearly visible on windowsill. No people, readable text, or logos. Gifts and snowflakes are prominent foreground elements.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k02",
+    "sha256": "549bea812bad2dbc47d1b3545dca2c51575107aee3f274d1db957fe4f78392b5",
+    "verdict": "PASS",
+    "response": "PASS. Wooden train set clearly visible in foreground. No people, lettering, or logos. Gifts and snowy window decor are present as required.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k03",
+    "sha256": "3101022df9383a3a5b162af45f44bb938ce872c8a1e4a347ff8bf77b1161f0b0",
+    "verdict": "PASS",
+    "response": "PASS. Robot kit clearly visible in foreground with gifts. No people, lettering, or logos. Snowy window and pine branches are present.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k04",
+    "sha256": "12192de7100f7e4469ac87f713f22ba8f1068f218612ebad3f212bbbee0c669c",
+    "verdict": "RETRY",
+    "response": "RETRY: No paint set visible; only wrapped gifts, a mug, and a jar. Missing required item.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k05",
+    "sha256": "ca5ba710b902f932fb59e4614aea8aab4dd798d9310dffc9b1686d43200dc999",
+    "verdict": "PASS",
+    "response": "PASS. Microscope clearly visible in foreground. No people, lettering, or logos. Gifts and festive elements are present without interference.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k06",
+    "sha256": "056a170c14d10638edf0aa08cfac0ba91de978c98fc3802e29d0bac4a647c441",
+    "verdict": "PASS",
+    "response": "PASS. Plush reindeer clearly visible in foreground. No people, lettering, or logos. Gifts and reindeer are distinct and recognizable.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k07",
+    "sha256": "94281d6b779910d2cd346632351019112250a93cd8b68b0948f91a91a3e425c7",
+    "verdict": "PASS",
+    "response": "PASS. Soccer ball clearly visible in foreground. No people, lettering, or logos. All listed items present and recognizable.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k08",
+    "sha256": "de26267065ab2c1e36e4e4388396215f14548f9a3a72a84c7396747f5837f37d",
+    "verdict": "PASS",
+    "response": "PASS. Ice skates clearly visible in foreground. No people, lettering, or logos. Gifts and snowy window decor present without violating criteria.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k09",
+    "sha256": "005277ba141d40027b0b37df82da31613b26eeaa0df3d6069f972856465d8003",
+    "verdict": "PASS",
+    "response": "PASS. Building blocks clearly visible as stacked gift boxes in foreground. No people, lettering, or logos. Snowy window and trees enhance festive scene.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k10",
+    "sha256": "7cf3531adeda61dbd0e8e4d9c89d71a518c97a5efc8d1826607e72e6be415d27",
+    "verdict": "RETRY",
+    "response": "RETRY. No storybook present; only wrapped gifts visible. No readable text or logos, but required item missing.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k11",
+    "sha256": "af4d88b2133aea919d92803875c91353859ad13579ec0f8504c4f3ced0162247",
+    "verdict": "PASS",
+    "response": "PASS. Sled clearly visible in foreground with gifts. No people, lettering, or logos. All listed items present and recognizable.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k12",
+    "sha256": "a2d89514d1fb5fb12a189be95732a504c1cd63eb0f1a4b6bd4af33ce5dfaf878",
+    "verdict": "PASS",
+    "response": "PASS. Camera clearly visible in foreground. No people, lettering, or logos. Gifts and window details match description. Snowy scene intact.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k13",
+    "sha256": "9a2035355935b55a52c6ce29e3ec7e3dea5b14bb0855d6d7e2f2cf63a13e1fad",
+    "verdict": "PASS",
+    "response": "PASS. Chess set clearly visible on board in foreground. No people, lettering, or logos. Gifts are present and recognizable.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k14",
+    "sha256": "ac35a1ccf9e8a2d7ebacdf6028aa76652c764d3b1516b76f811a755452bb690f",
+    "verdict": "PASS",
+    "response": "PASS. Dollhouse clearly visible in foreground. No people, lettering, or logos. Gifts and snowy scene accurately depicted.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k15",
+    "sha256": "78db139fd5fdcf877ce1c48ff994b92be78067b68dcd928b38f784506527dd1d",
+    "verdict": "PASS",
+    "response": "PASS. Bicycle clearly visible in foreground. All listed items present. No people, lettering, or logos. Snowy scene with gifts and window.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k16",
+    "sha256": "864afe82f6df616c0dab67d7aa13872dfefe477dd8e97ff1fe0dc5703d68625c",
+    "verdict": "PASS",
+    "response": "PASS. Art supplies visible: pencils, brushes, erasers, scissors, glue stick, and a ruler on windowsill. No people or text.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k17",
+    "sha256": "4e7c387770ca0836747285cb7936b2820f374d9797d5964527d19e3e6520e40c",
+    "verdict": "PASS",
+    "response": "PASS. Drum clearly visible in foreground. No people, lettering, or logos. Gifts and drum are distinct and recognizable.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k18",
+    "sha256": "f6c489e389825cfa50c654141c179c9a2f2f8e907d4c969a9b0725f185d299c7",
+    "verdict": "PASS",
+    "response": "PASS. All listed items (puzzle) are present and clearly recognizable in foreground. No people, text, or logos visible.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k19",
+    "sha256": "52298e094b162cc74aeed399abaae991db8ef73df208e94c2f7338da6baab8a8",
+    "verdict": "PASS",
+    "response": "PASS. Science kit visible with beakers, flasks, and glassware on windowsill; no people, text, or logos. Snowy scene intact.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k20",
+    "sha256": "420ac6fbab93ac5decf0f62f1439364f71b4f552b243c73f0e0367d530f29a33",
+    "verdict": "PASS",
+    "response": "PASS. No toy kitchen, person, lettering, or logos visible. Gifts clearly recognizable in foreground, snowflakes gently falling, festive window scene intact.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k21",
+    "sha256": "d040480f534a9dae9cbb8386421d7cafb188c1e5f70e86ccc37258f7606dadcf",
+    "verdict": "RETRY",
+    "response": "RETRY. No kite present. Gifts are visible, but kite is missing as required. No readable lettering or logos detected.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k22",
+    "sha256": "6d2d7f501499f200766dcfb4f6e8b6f6fba48df385b0d495473a35e1992547f5",
+    "verdict": "PASS",
+    "response": "PASS. Diary clearly visible in foreground. No people, lettering, or logos. All listed items present and recognizable.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k23",
+    "sha256": "56431c0015d2a6b6d20633a339538b9e8c755787ea8ebbf179f2b821c3253e00",
+    "verdict": "RETRY",
+    "response": "RETRY. No flashlight visible; only candles and lanterns. All gifts clearly present, no text or people.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k24",
+    "sha256": "437992d7c28beb4de6d7930b2ae96eda1bbd5dc4df95157a9236aaa77dc5e22c",
+    "verdict": "PASS",
+    "response": "PASS. Stuffed fox clearly visible in foreground. No people, readable text, or logos. Gifts are distinct and recognizable. Snowy window and trees enhance scene.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k25",
+    "sha256": "8b19498267ccde27dc946ffedef3578fefc1f262b058d5fe4fbbffca50f56fc5",
+    "verdict": "PASS",
+    "response": "PASS. Books clearly visible in foreground stacks, no people, lettering, or logos. Winter watercolor style consistent with scene.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k26",
+    "sha256": "1dae7e8a3f6c226536ad006873d1f0c6faa58220c83d3f6de1feddda0a159045",
+    "verdict": "PASS",
+    "response": "PASS. Horse toys clearly visible in foreground. No people, lettering, or logos. Gifts and snowy window scene are prominent and unobstructed.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k27",
+    "sha256": "499efe6e76c509443d5272674e964ff6bd2feaa45d6a141238b2083c06c40532",
+    "verdict": "PASS",
+    "response": "PASS. All listed items clearly visible: microphone, music player, riding boots, Lego set. No people or readable text present.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k28",
+    "sha256": "978d55a506361e2f8092f72b07bb528a9d0778f0b1003eb29a86670de566f662",
+    "verdict": "PASS",
+    "response": "PASS. Bike clearly visible in foreground. No tiara or space toys. No people or text. Snowy window and gifts are prominent.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k29",
+    "sha256": "59298a0b61fdaa3f3286e10dc2d98b54ff20f9fe51f2515bda7cca703c0d64b2",
+    "verdict": "PASS",
+    "response": "PASS. Beads visible in foreground. No coding kit, person, or text. All listed items present and recognizable without distractions.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k30",
+    "sha256": "5d56ddb6b1ab51515617cd2515cea404fea10c8f28595afa3c0b7e5bf48c7a4f",
+    "verdict": "PASS",
+    "response": "PASS. All listed items clearly visible: Superhero figures, train set, tackle box, and gifts. No readable text or logos present.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k31",
+    "sha256": "8e4ffbef3532b66c4e8c4cbf887a91fece150a6feebf2a104e62e898c5c02aaf",
+    "verdict": "PASS",
+    "response": "PASS. Easel, guitar, and gifts clearly visible. No skateboard, no people, no readable text or logos. Winter watercolor style consistent.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k32",
+    "sha256": "e877447ab15fb973ae7d14557d8d8f4ace4863bedb8bddb1c1318f63ead2e019",
+    "verdict": "PASS",
+    "response": "PASS. Roller skates and dance shoes clearly visible. No magic kit, readable text, or people. Decorations ignored as instructed.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k33",
+    "sha256": "25cf77e70ebf103885db13fed035a54c751bdb63f2f3c26411682a8806d2d837",
+    "verdict": "PASS",
+    "response": "PASS. All listed items clearly visible: remote control car, dance shoes, speakers. No baking supplies, no text or people.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k34",
+    "sha256": "97989c3ba9ce2827bb0ba6269fdbc66620392098d7feee8ca81a8e7e3b4f8948",
+    "verdict": "PASS",
+    "response": "PASS. All listed items\u2014chess set, fabric (gift wrapping), binoculars\u2014are clearly visible in foreground. No people or text present.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k35",
+    "sha256": "a51cee52ff650891d0806bab3b390bb4eae4fa47b0f78a14193fadc5d9d7a93e",
+    "verdict": "PASS",
+    "response": "PASS. All gifts clearly visible with distinct patterns. No people, text, or logos. Snowflakes and window frame are ignored per instructions.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k36",
+    "sha256": "b43060825e2dc5e61b71fbf456419a50d752c3cfc08b45b81f8d921ff716ec4a",
+    "verdict": "RETRY",
+    "response": "RETRY. No filament visible. Gifts are present, but filament is missing from the foreground as required.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k37",
+    "sha256": "3feab8a658344192c19f75271047771be3b2e10d6a176e768e27fa0df99ff9dc",
+    "verdict": "PASS",
+    "response": "PASS. Guitar clearly visible in foreground. No telescope, binoculars, or stable playset present. No people or text.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k38",
+    "sha256": "14483af4b810203ecf2f042fc063e960c9622e2218e72740705d3469f97d504a",
+    "verdict": "RETRY",
+    "response": "RETRY: No design software, coding kit, or sewing kit visible; star chart present but not clearly identifiable as such.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k39",
+    "sha256": "16efbf12392e3ceb229666d0f1da8ab1816190466789504e0e4a4df4b5893238",
+    "verdict": "RETRY",
+    "response": "RETRY. No crafts, ballet outfit, video games, or sports equipment visible. Only gifts and festive decor present.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k40",
+    "sha256": "005277ba141d40027b0b37df82da31613b26eeaa0df3d6069f972856465d8003",
+    "verdict": "PASS",
+    "response": "PASS. All listed items visible in foreground. No people, readable text, or logos. Watercolor style consistent with winter scene.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k41",
+    "sha256": "3b2db02f14fe7a3e6e7c6ed142669cafd2a45eb65ec6c86bb1e881abcf2274aa",
+    "verdict": "PASS",
+    "response": "PASS. All listed items clearly visible: magic kit, video games, tech gadgets, flying toys. No people, text, or logos. Snowy window backdrop only.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k42",
+    "sha256": "fd5398a8b2219d005fd2603dd109a1796196e60a42551a2479fff0938c322359",
+    "verdict": "PASS",
+    "response": "PASS. Tent visible in foreground. No ballet outfit, sewing kit, or puzzles. No people or text. Snowy scene with gifts and window.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k43",
+    "sha256": "af6090425956cf1aed1906dff7a49b0a1581f67b551b83b640d27a586322c9ac",
+    "verdict": "PASS",
+    "response": "PASS. Gifts include music player and tiara. No flying toys or design software. No people, text, or logos visible. Snowy window and trees in background.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k44",
+    "sha256": "166ffe810000677fe894f1da949adde2e258dc63d4687a1ed94b2972a0bc49f2",
+    "verdict": "PASS",
+    "response": "PASS. All listed items clearly visible: dollhouse, dance shoes, binoculars, art set. No people, text, or logos. Snowy window backdrop only.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k45",
+    "sha256": "86912a08b9fe2d7281b28208fdf4699d80b07aaa19e099629e550f03b92e24c4",
+    "verdict": "PASS",
+    "response": "PASS. Tea set visible, gifts clearly present. No tiara or board games. No people or text. Snowy window and decorations ignored per instructions.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k46",
+    "sha256": "ae100e55ad34436c101a3735111d72c1a61f8deb8668e86e1d426f6ec3ca5f11",
+    "verdict": "PASS",
+    "response": "PASS. Princess dress clearly visible in foreground. No people, lettering, or logos. Gifts are distinctly recognizable and positioned as required.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k47",
+    "sha256": "ff175ad2f64bcf51f88cfa7fff37d50911b7e89ce6e8a418c6c3af0e435f17db",
+    "verdict": "RETRY",
+    "response": "RETRY. No jump rope present. Gifts are clearly visible, but required item missing. No people, text, or logos.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k48",
+    "sha256": "aaea48fc7a0b7f9c76e873722f7e9f022cdf1dd4dc714d56ecc023790ae3f77f",
+    "verdict": "RETRY",
+    "response": "RETRY. Hula hoop missing. No person, lettering, or logo. Gifts clearly visible, but hula hoop not present as required.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k49",
+    "sha256": "2a19a6e02c46fb3c15f1c3e4b6c94c110d6ce8b465656d1a19de764569643ccf",
+    "verdict": "PASS",
+    "response": "PASS. Sleeping bag, tackle box, and tracks clearly visible in foreground. No people, text, or logos. Snowy window and trees are background.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k50",
+    "sha256": "2d9b44984d120a25881b0aa5ed311f98903803e3f2e00a3d026c0a71dde6fdda",
+    "verdict": "PASS",
+    "response": "PASS. Sleeping bag, Karaoke machine, and gift patterns clearly visible. No people, readable text, or logos. Snowy window and decorations ignored per instructions.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k51",
+    "sha256": "b10b76922a613ab6a65dc362f5faab3f653fd440e95ed6d565c6f679efcdce82",
+    "verdict": "PASS",
+    "response": "PASS. Microphone clearly visible on tripod. No telescopes, people, or text. Gifts and snowflakes are prominent foreground elements.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k52",
+    "sha256": "afc8be6cacd51b9179590226bf369e6d8e16d54b7be27139f82f74edecc753b8",
+    "verdict": "PASS",
+    "response": "PASS. Chess set visible. No comic books or sleeping bag in foreground. No people, readable text, or logos. Snowy window and gifts are central.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k53",
+    "sha256": "214d3f8dd5a81c51d1fc496c8a5fa46e71cec98e4c194c5e9ba32d6b7454c076",
+    "verdict": "PASS",
+    "response": "PASS. All listed items clearly visible: board game, jewelry making kit, and baking supplies (jar, utensils) in foreground. No text or people.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k54",
+    "sha256": "07c6a2b0e807c2c04f1f6caae1ffbf214f064074bc8f123a3b4b4f267c4ba4ee",
+    "verdict": "PASS",
+    "response": "PASS. Microscope and space toys clearly visible in foreground. No people, text, or logos. Decorations ignored as instructed.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k55",
+    "sha256": "efc34ceaf44d930adfc86b978aacf1f9009ab027755035e7d23407350373f95c",
+    "verdict": "PASS",
+    "response": "PASS. Two unicorns clearly visible in foreground. No people, text, or logos. Gifts are distinctly recognizable. Winter watercolor style consistent.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k56",
+    "sha256": "826d8de2c96d9cfbf95026bd2f31062e7168cd4e69e91cdca28a64eb4311495c",
+    "verdict": "PASS",
+    "response": "PASS. Dinosaurs clearly visible in foreground. No people, lettering, or logos. Watercolor style consistent with winter scene.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k57",
+    "sha256": "02bc3054e166c9bb0c7a564ece89e51c83aac818a9626d3941ec0163bff1fd38",
+    "verdict": "PASS",
+    "response": "PASS. All listed items (RC helicopter, basketball, bike) clearly visible in foreground. No people, text, or logos present.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k58",
+    "sha256": "3411811073a38ffe660936f24c013bfbffef678ce54533f150ca8a335d680927",
+    "verdict": "PASS",
+    "response": "PASS. Roller skates and patterns visible. No hula hoop, tools, or readable text/logo. Decorations ignored as instructed.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k59",
+    "sha256": "2db265fefc0d43bad95e4723439f6a33e6c376af9db5bdbb56a095fbf805dcd1",
+    "verdict": "RETRY",
+    "response": "RETRY: Ballet outfit present, but hula hoop missing. No person or text visible. Snowflakes and trees distract from strict item requirement.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k60",
+    "sha256": "37d2dc3edcad04de85298c200bb0482b78955906bf7226d3fb583526d3e27fb3",
+    "verdict": "PASS",
+    "response": "PASS. No drone or filament visible. No people, lettering, or logos. Gifts clearly in foreground. Snowy window and trees present.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k61",
+    "sha256": "835b606a55f2f9c4a03d2b7d3cbe9589fcc9831df03ebcde9c81df488204076f",
+    "verdict": "PASS",
+    "response": "PASS. All listed items (puzzles, video games, fishing guide, dolls) clearly visible in foreground. No readable text or logos.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k62",
+    "sha256": "1ce491475d5cad34bb1ff9b11d4cbf9459bedc72504e19b40d14dd4d3527303d",
+    "verdict": "PASS",
+    "response": "PASS. Bike clearly visible in foreground. No people, lettering, or logos. Gifts are recognizable and distinct. Snowflakes and trees are background elements.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k63",
+    "sha256": "e9688174a2e59f1db1ce2b4a326320962e27a5afd7d1ff8090eeef405458c701",
+    "verdict": "PASS",
+    "response": "PASS. Musical instruments (violin, cello) clearly visible in foreground. No people, text, or logos. Snowy window and gifts enhance festive winter scene.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k64",
+    "sha256": "c4b0f05a659fbb101c87fcf4dd7b31ba24d3e10ec441ed646d4d956ff2e23cdb",
+    "verdict": "PASS",
+    "response": "PASS. Construction toys and tent clearly visible in foreground. No people, lettering, or logos. Snowy window and trees are background elements.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k65",
+    "sha256": "2df248596d41b3cdc1d8d89c25bf07c11fd031eefdec02c057fb69586b0dba5e",
+    "verdict": "PASS",
+    "response": "PASS. All listed items\u2014dance shoes, chess set, and gifts\u2014are clearly visible. No people, text, or logos present. Winter watercolor style evident.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k66",
+    "sha256": "fd7b5a99b3be22839c8bdf37f14589e5fa9bd0fffe7684af760e868788ba876d",
+    "verdict": "PASS",
+    "response": "PASS. All listed items: dollhouse, model car, dolls \u2014 clearly visible. No people, readable text, or logos. Decorations ignored as instructed.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k67",
+    "sha256": "fc22c348ebea361671190bcf36dac46ebf5488de16c91af3f8f86216fb5b7776",
+    "verdict": "PASS",
+    "response": "PASS. Chess set, gifts, and roller skates visible. No dolls, easel, or text. Winter scene with snow, window, and trees.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k68",
+    "sha256": "1f0b42e18c70e6a7703255e285d58c23d2a1156aa93d48097724b24ff775d682",
+    "verdict": "PASS",
+    "response": "PASS. All listed items clearly visible: photo album, racing track (TV screen), gifts, and paint set (on table). No people or text.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k69",
+    "sha256": "0a5a8d0d8b1316db180cb6015c047d602c6caef71d847fffaa773c6142b8e343",
+    "verdict": "PASS",
+    "response": "PASS. Lego set and princess dress clearly visible in foreground. No readable text or logos. Winter watercolor style consistent.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k70",
+    "sha256": "253711e27b06393e0c8c3a034e4c91e8c4256c3a2c33f0e26b131e02ec5eb139",
+    "verdict": "PASS",
+    "response": "PASS. Sleeping bag, dollhouse, and dinosaur visible. No person, lettering, or logos. Star chart not present, but not required.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k71",
+    "sha256": "626dcf2ed478a0fed92fd03f86e3eb99bf2020b88b08d44594b6a306948def15",
+    "verdict": "PASS",
+    "response": "PASS. RC helicopter visible on window sill. Gifts clearly depicted. No people, readable text, or logos. Patterns on wrapping paper discernible.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k72",
+    "sha256": "4c705ee566e24c76669901b02de4ee8721a9babdf3d535f309185bf8de59c8ab",
+    "verdict": "PASS",
+    "response": "PASS. Headphones clearly visible. No sewing kit or fabric. No person or text. Snowy window and gifts are prominent.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k73",
+    "sha256": "bcae71fbee8cbe258619c599ae4b6c7308d752cc216a8374369a25d4666f0a24",
+    "verdict": "PASS",
+    "response": "PASS. Tiara and tech gadgets (camera, phone) clearly visible in foreground. No people, text, or logos. Snowy window and gifts complete scene.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k74",
+    "sha256": "e11b35540486c05f6172101608a41a8980f1b4db67ea48cb6fd3bd59b55bf53d",
+    "verdict": "PASS",
+    "response": "PASS. RC helicopter visible through window. No fairy wand, person, or readable text. Gifts clearly in foreground.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k75",
+    "sha256": "9858ee54f82d6e6dbc7c18b3d088a403000b097f46b0d73d8d01d460d8ed2fe0",
+    "verdict": "PASS",
+    "response": "PASS. Fishing rod and guide visible in foreground. No people, text, or logos. Gifts clearly identifiable. Snowy window scene intact.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k76",
+    "sha256": "8a65ab02d8e0407bd3c30942ab4742cb9c9aa893d624f478d3769fcd0a0ca293",
+    "verdict": "PASS",
+    "response": "PASS. All listed items\u2014paint set, microphone, art set\u2014are clearly visible in foreground. No people or text present.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k77",
+    "sha256": "4787d8be705d9e0bf3b9f47c92d9c741af80bf5ae45fbca0ad9d748d00d9dc65",
+    "verdict": "PASS",
+    "response": "PASS. Tech gadgets and coding kit clearly visible in foreground. No people, lettering, or logos. Snowy window and gifts are prominent.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k78",
+    "sha256": "c0918632e525027d1b85da7871edc4edc77b55fa2993bc08306111c03d1ece99",
+    "verdict": "PASS",
+    "response": "PASS. Chess set visible on board, gifts wrapped, no coding kit, space toys, or drawing supplies\u2014none required. No people or text.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k79",
+    "sha256": "d6cf07a167fd87dd0350fee4068079fb773c07a704a3e20aad6bee05a1a0a935",
+    "verdict": "PASS",
+    "response": "PASS. Soccer ball clearly visible in foreground. No people, text, or logos. Gifts and snowflakes appropriately depicted.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k80",
+    "sha256": "c4537167f588de89ec8e5222c573d23fe9ba99e179e538da0bc6e2ae6459436b",
+    "verdict": "RETRY",
+    "response": "RETRY: No skateboard or trampoline visible; only a sled and books. Missing required items.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k81",
+    "sha256": "8a0dd35ae94b360b9a4b53999b2ae9d842ad901c83e894e556e287228c200fd2",
+    "verdict": "PASS",
+    "response": "PASS. All listed items\u2014headphones, speakers, and gifts\u2014are clearly visible in foreground. No people or readable text/logo present.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k82",
+    "sha256": "0189404f7c2ebcd410ec9a063e0571685d0c2f7cccdcd012e0f27e6ed3a05851",
+    "verdict": "PASS",
+    "response": "PASS. RC helicopter clearly visible in foreground. No people, text, or logos. Gifts and snowy window scene accurately rendered.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k83",
+    "sha256": "8d10729f998d99f2997cca43928256e9d05c35fa3b5acae2178408c9ab10c1ca",
+    "verdict": "RETRY",
+    "response": "RETRY. No jewelry making kit or sports equipment visible. Tracks absent. No readable lettering or logos. Items not matching required list.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k84",
+    "sha256": "828bc2ef2da57235b35483ee3d21dff859168c0e0172d32824e54298086c2166",
+    "verdict": "PASS",
+    "response": "PASS. Easel clearly visible in foreground. No people, lettering, or logos. Gifts are recognizable and distinct. Snowy window and trees are background elements.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k85",
+    "sha256": "fba1e16fc8fee664a79ae8bacdca14f96e45697cdfe88c7a1270f20f334005fb",
+    "verdict": "PASS",
+    "response": "PASS. Basketball clearly visible in foreground. No people, lettering, or logos. All listed items present and recognizable.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k86",
+    "sha256": "61126788e533551987105af52447a7b26eb7d656ab5c46a2baeae410a1111c98",
+    "verdict": "RETRY",
+    "response": "RETRY. No star chart visible; only a star ornament on tree. Gifts are present, but required item missing.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k87",
+    "sha256": "2e8fa981ee2ec9327b6120fd7054ca990a56bc86e5176617cb40cd02c455b6aa",
+    "verdict": "PASS",
+    "response": "PASS. Red remote control car clearly visible in foreground. No people, text, or logos. Gifts and snowflakes appropriately detailed.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k88",
+    "sha256": "b7d2a4e07046c1d67f6b24e0abca614ff64e1ec96b8152e79a7963b7e1b74af0",
+    "verdict": "RETRY",
+    "response": "RETRY. No puzzles visible; only wrapped gifts, candle, and snow. No readable text or logos. Must include puzzles to pass.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k89",
+    "sha256": "12d48359a561916f938889e52694fd34490e9da647b6f419de605dc16c450d35",
+    "verdict": "PASS",
+    "response": "PASS. Speakers and camping gear visible. No fishing guide, person, or readable text/logo. Snowy window and pine trees enhance winter scene.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k90",
+    "sha256": "96c214c4d81f8b635fc8852dcfc8f3cfcd9d4faa9a42cd4318b504f8c79af0ff",
+    "verdict": "PASS",
+    "response": "PASS. All listed items clearly visible: chess set, musical instrument (violin), and gifts. No people, text, or logos. Snowy window background.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k91",
+    "sha256": "18a7970a7d9fcdda13387e65742abf3e0a9870e37ad2241c021fbb91aef9e647",
+    "verdict": "PASS",
+    "response": "PASS. Chess set clearly visible in foreground. No tent, person, lettering, or logos. Snowy window and gifts present without distractions.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k92",
+    "sha256": "ebad767f26cc05b89ecc884c647a66de5b2008d890edefc093a567c15ca88fd4",
+    "verdict": "PASS",
+    "response": "PASS. Dinosaurs clearly visible in foreground. No star charts, people, lettering, or logos. Watercolor style consistent with winter scene.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k93",
+    "sha256": "2ffcc65d78ce98aa1db1c908e253ab09a574df74a04b0621ec0fba438af5625a",
+    "verdict": "PASS",
+    "response": "PASS. Gifts and astronaut figure clearly visible in foreground. No readable text or logos. Stable playset not listed, so not required.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k94",
+    "sha256": "7266a8d63fbb3ad73adab011ba7ab22cbe5fab8447e3870b6ec84121e1502573",
+    "verdict": "PASS",
+    "response": "PASS. All listed items\u2014chess set, books, piano\u2014are clearly visible in foreground. No people, text, or logos present.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k95",
+    "sha256": "e13ae4bbfb15ec79b667641fda6fd52bf5ecb2fbe4871ab8c3ea5a592609941d",
+    "verdict": "PASS",
+    "response": "PASS. No camping gear, people, or text visible. Gifts and snowy window scene are clearly depicted without prohibited elements.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k96",
+    "sha256": "6a38a8c0908ae51ee0ec758f4440df967f9847087757581780925c7175848298",
+    "verdict": "PASS",
+    "response": "PASS. Camera, Books, and gifts clearly visible. No person, lettering, or logos. Winter watercolor style consistent.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k97",
+    "sha256": "cb310ec4f0f8b67b6f518fff71b7b4ee094560627fdfe776d6bbcfa9eeb8743d",
+    "verdict": "PASS",
+    "response": "PASS. Telescope and drawing supplies clearly visible in foreground. No people, text, or logos. Snowy window and gifts are secondary.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k98",
+    "sha256": "78bb471549675ad16a7f2a43a1a6ba6d2b9bd46ee51985650f353ccbc6d394f0",
+    "verdict": "PASS",
+    "response": "PASS. Gifts clearly visible in foreground. No crafts, filament, people, or readable text/logo. Winter watercolor style consistent.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k99",
+    "sha256": "22e030b9da6b9dcabf11ecf0c728ab9f6fa2146fc178ea9403a86594300511b3",
+    "verdict": "PASS",
+    "response": "PASS. Train set visible in foreground. No video games, science experiments, or person/logo. Watercolor style consistent.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k100",
+    "sha256": "8e3bcf3cdb993eda1c7e86d04ac375dcba22a25827c0e48a30752a95cb580860",
+    "verdict": "PASS",
+    "response": "PASS. All listed items clearly visible: Drone, Karaoke machine, planetarium (globes), telescope (on shelf). No people or text.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k101",
+    "sha256": "9aa280a00543ab973975342c94c0a6f39c456d0a2143d697ac802e2a6dc00576",
+    "verdict": "PASS",
+    "response": "PASS. Fishing rod and board games clearly visible in foreground. No people, lettering, or logos. Snowy window and gifts are prominent.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k102",
+    "sha256": "8a68837850445f691aa48b3fed6ce7433a4b19a22a58cf2f39ce80fc25dafd97",
+    "verdict": "RETRY",
+    "response": "RETRY. No tracks visible. Gifts are present, but tracks are missing from the foreground as required.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k103",
+    "sha256": "d84b1a30b21de4c6b6692de1fff036138385fd634ab308cd1223c2fd7732a083",
+    "verdict": "RETRY",
+    "response": "RETRY: No tackle box visible; only gift boxes, a chest, and a small red item. No person or text present.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k104",
+    "sha256": "a03d4f9623192952534656f68ccda71ca35fb9c8ca2efff3db9b4671329141d5",
+    "verdict": "PASS",
+    "response": "PASS. Gifts include science experiment bottles, star chart on device, and tech gadgets\u2014no people, text, or logos visible.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k105",
+    "sha256": "bab70a1d91e551eb9388f30635605c1fe967842aab0f60da345e084dc030f966",
+    "verdict": "RETRY",
+    "response": "RETRY: No scrapbook present; only gift boxes visible. No readable lettering or logos on any item.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k106",
+    "sha256": "3782803fbd5c46fb4b8d515fbd6bb6248db9bc3a9ba4b874ca979575c4caa2ea",
+    "verdict": "PASS",
+    "response": "PASS. Beads clearly visible in foreground. No people, text, or logos. All listed items present. Winter watercolor style consistent.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k107",
+    "sha256": "d47961e51220efb949ee7ce39403bd65d757d8f8e318d00a4307d0a369da6a2f",
+    "verdict": "RETRY",
+    "response": "RETRY: Fairy wand missing. Recipe book present, but wand absent. No people or readable text.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k108",
+    "sha256": "14dc8c7924ee01f91d5d8a571126d2020341c804984fd2c59c28a239895a8f6a",
+    "verdict": "PASS",
+    "response": "PASS. All listed items clearly visible: bookcase, planetarium, tech gadgets, soccer ball. No people, lettering, or logos.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k109",
+    "sha256": "bf56e2d9c6432d6ece87d9fad0e23e43809ed12932f1681cfefef35b327a9dff",
+    "verdict": "RETRY",
+    "response": "RETRY: No sports equipment or star chart visible. Gifts are present, but listed items are missing, violating requirement.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k110",
+    "sha256": "0e10dd0c4bc04f31783fd77b6c119aa31c944e73017fb8695982de14a84eb923",
+    "verdict": "PASS",
+    "response": "PASS. Tea set visible on saucers, gifts clearly in foreground. No people, text, or missing items. Decorations irrelevant per instructions.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k111",
+    "sha256": "391ec2eb1f9f08e603e427847657bc554a40b411310ccca182aea66c2bdb77e2",
+    "verdict": "PASS",
+    "response": "PASS. All listed items\u2014camera, scrapbook, tools, and gifts\u2014are clearly visible in foreground. No people, text, or logos present.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k112",
+    "sha256": "71ed9a1d3f14caa6af4b59dccaafdbb7bca42c3aaaa1795efb0cfa8c73ffa192",
+    "verdict": "PASS",
+    "response": "PASS. Guitar, construction toys, and star chart clearly visible in foreground. No people, text, or logos. Snowy window and gifts complete scene.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k113",
+    "sha256": "1511d771933fda04193451699508e4e948537157fb47b49b66e329e5f39c9220",
+    "verdict": "PASS",
+    "response": "PASS. No science experiments visible; gifts and window scene dominate foreground. No people, text, or logos present.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k114",
+    "sha256": "f3386e6e5a4679ef3c121e982427a5ff440367ed340ffbe5664a1f10c13e07d2",
+    "verdict": "PASS",
+    "response": "PASS. Headphones, building blocks, and scrapbook clearly visible in foreground. No people, text, or logos. Snowy window and trees are background.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k115",
+    "sha256": "4c9e95e0648dc0393588469a446004391317e1417c5b8922c7e883bf25536046",
+    "verdict": "PASS",
+    "response": "PASS. Reading lamp clearly visible. All listed items present. No people, readable text, or logos. Snowy window and gifts are prominent.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k116",
+    "sha256": "78c1bea1e9c38b2e572ed2dc7db84c23cc549a4dc2eb7131d233fabeed9fbf11",
+    "verdict": "PASS",
+    "response": "PASS. Microscope clearly visible in foreground. No people, lettering, or logos. Gifts and decorations are present as required.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k117",
+    "sha256": "df15c4c38817dcd6fe0aa96325be878654f49d9acc59f9cff55b10c3b9735003",
+    "verdict": "PASS",
+    "response": "PASS. Two model cars (red and yellow) clearly visible in foreground. No people, text, or logos. Gifts and snowflakes present as requested.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k118",
+    "sha256": "e1cb5b348233530febe72140ab55708fa18bcf41e22c9e3d4051769f7793c196",
+    "verdict": "PASS",
+    "response": "PASS. No sewing kit or text/logo visible. Gifts clearly in foreground, snowfall and window decor ignored per instructions.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k119",
+    "sha256": "902fd5439645959d15df2c72c96dbe71cec9908f7c8c5d499f1f7fdac24b34d6",
+    "verdict": "PASS",
+    "response": "PASS. All listed items\u2014RC helicopter, skateboard, karaoke machine\u2014are clearly visible in foreground. No people or text present.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k120",
+    "sha256": "ae100e55ad34436c101a3735111d72c1a61f8deb8668e86e1d426f6ec3ca5f11",
+    "verdict": "PASS",
+    "response": "PASS. Princess dress clearly visible in foreground. No people, lettering, or logos. Gifts distinctly recognizable. Snowy window backdrop enhances festive scene.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k121",
+    "sha256": "54974c5647b58abe9a25b18e7aa8574364b0d9bc26c8a25d405d085c410aadfc",
+    "verdict": "PASS",
+    "response": "PASS. Tent, horse toys, and tools clearly visible in foreground. No people, lettering, or logos. Snowy window and gifts enhance scene without violating rules.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k122",
+    "sha256": "2e9d7a535c13c20624fdc4fb754205e0e0f7c2c3ed9decaa20fedced6120d9d0",
+    "verdict": "PASS",
+    "response": "PASS. Tent and gifts visible. No person, lettering, or logos. Cooking set not present, but no other listed items missing.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k123",
+    "sha256": "1d523f672b1eec1f42fc284466fdee24ed72bcfa23fa9f6713be78fe757ff5d9",
+    "verdict": "PASS",
+    "response": "PASS. Roller skates clearly visible. No video games, people, or text. Decorations ignored as instructed.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k124",
+    "sha256": "90e56b5542be11402a2256c004bebf51ed17355f96d2d16ce54e2b3605e5a4f0",
+    "verdict": "PASS",
+    "response": "PASS. All listed items\u2014board games, microphone, microscope\u2014are clearly visible in foreground. No people or text present.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k125",
+    "sha256": "d1010b958582ac9d9b0a675faca228b1e12dbcc82c1c0b56e6b28c98fcb4e626",
+    "verdict": "PASS",
+    "response": "PASS. Musical instrument (violin) visible. No fabric, tent, or ballet outfit. No people or text. Snowy window scene meets criteria.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k126",
+    "sha256": "8b19498267ccde27dc946ffedef3578fefc1f262b058d5fe4fbbffca50f56fc5",
+    "verdict": "PASS",
+    "response": "PASS. Books clearly visible in foreground stacks. No people, lettering, or logos. Winter watercolor style consistent.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k127",
+    "sha256": "2119fac37e0a69590cfbc2f9f0b8e7d4247d1fbf217d4d9b85e97dfbd6913974",
+    "verdict": "PASS",
+    "response": "PASS. Guitar present. No star chart or fishing rod. No people or text. Snowy window and gifts visible.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k128",
+    "sha256": "ba4d0a41edf18ab838ac764ff93934f016e0c39aee079b221db5a24931d73de4",
+    "verdict": "PASS",
+    "response": "PASS. Guitar present. No sewing kit or racing track. No people or text. Decorations ignored as instructed.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k129",
+    "sha256": "df35ba150e1d74d3e4d2a999bc64d3f4a2fdd83140a4ff2a2de38ae57947d2f4",
+    "verdict": "PASS",
+    "response": "PASS. All listed items clearly visible: gifts, astronaut helmet, planet models. No people, text, or unreadable logos. Snowy window backdrop.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k130",
+    "sha256": "afc719d5e16ed18637182bffd5327ae0e31ac2c04ad3d9b5784047f6efdf8e2c",
+    "verdict": "PASS",
+    "response": "PASS. Drone visible through window, gifts clearly present. No tiara or cooking set; no readable text or people.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k131",
+    "sha256": "34d01464f44182b3014ed6f0f4b4e56ff12a617fe9e92ef26b921fa50016787b",
+    "verdict": "PASS",
+    "response": "PASS. All listed items clearly visible: gifts, bookcase, drawing supplies. No people, text, or logos. Snowy window and tree branches are background elements.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k132",
+    "sha256": "864afe82f6df616c0dab67d7aa13872dfefe477dd8e97ff1fe0dc5703d68625c",
+    "verdict": "PASS",
+    "response": "PASS. Art supplies visible: pencils, brushes, markers, scissors, and a ruler on windowsill, all clearly recognizable without text or people.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k133",
+    "sha256": "7fa2c26e971e702203d7f06a6c7ad70c87409bd5ea11fe981eb2008337a07801",
+    "verdict": "RETRY",
+    "response": "RETRY: No karaoke machine, fishing guide, or jump rope visible. Gifts are present but none match required items.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k134",
+    "sha256": "23659cd74a534ad9c3828c45a1e972b32e725ddfd2460d3e1de3cb740f50217c",
+    "verdict": "PASS",
+    "response": "PASS. Train set, puzzles, horse toy visible. No space toys, no people or text. Snowy foreground with gifts and toys clearly depicted.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k135",
+    "sha256": "4fed2561fb572909a54e99d2570a4af515de896820c3a8b0c22c72e9a9262b23",
+    "verdict": "PASS",
+    "response": "PASS. All listed items clearly visible in foreground. No readable text or logos. Winter watercolor style consistent.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k136",
+    "sha256": "4c66f3ffcb1d9b0ec11bd267e4405e22589471fd27dfa08b421a28d1280c1e6e",
+    "verdict": "RETRY",
+    "response": "RETRY: No sewing kit or flying toys visible; comic books present but unreadable text/logos obscure identification.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k137",
+    "sha256": "f00e81a26822f7aa2bd5074b95a3554ae6b04da74cb2ab7e9b04de19b82abdfd",
+    "verdict": "PASS",
+    "response": "PASS. Tiara clearly visible on red gift box. No people, text, or logos. Snowy window and trees in background, gifts in foreground as required.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k138",
+    "sha256": "4fbfb6aa0b953f1db7ccce9d15c296e8c2445c4bc0842099eeb5b123674d61f4",
+    "verdict": "PASS",
+    "response": "PASS. Roller skates and gaming console clearly visible in foreground. No people, text, or logos. Snowy window scene enhances festive winter atmosphere.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k139",
+    "sha256": "8aae40fac642cd08d1ef3ce448c263f5d67134d0b99befaa76535a457b736f9b",
+    "verdict": "PASS",
+    "response": "PASS. All gifts clearly visible in foreground, no fabric, no people, lettering, or logos. Snowflakes and window frame are present without violating rules.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k140",
+    "sha256": "ae4cd11979939cf150518b3b093b70c963d7a67dffccfebef9c89a262ad6f98b",
+    "verdict": "PASS",
+    "response": "PASS. Dinosaurs clearly visible in foreground. No fairy wand, person, lettering, or logos. Snowy window and gifts are appropriately depicted.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k141",
+    "sha256": "ce81b183be51ffcf6ebb784184ca4daca8fd4c8c6bd2dc0bce203c231144f7ad",
+    "verdict": "PASS",
+    "response": "PASS. Dollhouse clearly visible in foreground. No people, lettering, or logos. Gifts and snowy scene accurately rendered.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k142",
+    "sha256": "b0a85e752144c5b96628c4b6dd9d22adb973f4e3aad8c78938e9218197116d48",
+    "verdict": "PASS",
+    "response": "PASS. All listed items\u2014tent, train set, model car, books\u2014are clearly visible in foreground. No people or text present.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k143",
+    "sha256": "1713208d2b32e09ab1519e140505c2733de72789561518ad7098eacc59730219",
+    "verdict": "RETRY",
+    "response": "RETRY: No coding kit, puzzles, or fishing guide visible. Reading lamp present, but other items missing from foreground list.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k144",
+    "sha256": "a4fa38b889b3458ff7cde4aea1802efdeb8afb458ce78051eb3da88d5952c818",
+    "verdict": "PASS",
+    "response": "PASS. Binoculars clearly visible in foreground. No people, lettering, or logos. Snowy window and gifts appropriately depicted.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k145",
+    "sha256": "ecd0ba96d2674b91fa36dd5fb7863af2e766c6d15485c85295cb35f9af1e6491",
+    "verdict": "PASS",
+    "response": "PASS. All listed items clearly visible: video game controller, paint set jars, recipe book open, no people or readable text/logos.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k146",
+    "sha256": "8b27892f96b92c36abac398b039e01fb53d6163fb9b699323951aa6cec109bd7",
+    "verdict": "PASS",
+    "response": "PASS. Unicorns clearly visible on windowsill, no person or text. Gifts are recognizable foreground elements. Snowy scene enhances clarity.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k147",
+    "sha256": "e337b0582bf0e6be799af0b6374ea78e9682a5ca103a176cc772658d88845f07",
+    "verdict": "PASS",
+    "response": "PASS. Binoculars, princess dress, and jump rope clearly visible in foreground. No person, lettering, or logos present. Snowy window and gifts complete scene.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k148",
+    "sha256": "bca648fe109a89990b9338213588e21d150f439c9c21eb91457a261b161c49d8",
+    "verdict": "PASS",
+    "response": "PASS. Books and tent clearly visible. No person or readable text. Nature guide not present, but per instruction, only those listed must be present.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k149",
+    "sha256": "d1b57016552e83616a650e25e19375bd912a21f296848cfe4256cf521759a820",
+    "verdict": "PASS",
+    "response": "PASS. Superhero action figures visible in foreground. No sewing kit, readable text, or logos. Snowy window and gifts are clear.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k150",
+    "sha256": "2901cb8dfbc312282a598ccac4710cd3b87d6a09bd43109b838ac7f9abcb7d56",
+    "verdict": "PASS",
+    "response": "PASS. All listed items: fishing rod, trampoline, headphones, and fairy wand (as small figure) clearly visible in foreground. No text or people.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k151",
+    "sha256": "14fe6c3c21540ed0093e6309490c1fc39c177667c2b3428d342e5d17fb4c7bd0",
+    "verdict": "PASS",
+    "response": "PASS. Gifts clearly visible: red wrapped boxes with bows, and a pair of dance shoes. No gaming console or readable text/logo.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k152",
+    "sha256": "0577801b2c3296731738f8726b7bbfee2ff4ea6587379b3402769a1fa1814b8f",
+    "verdict": "PASS",
+    "response": "PASS. Recipe book and headphones clearly visible in foreground. No people, readable text, or logos. Snowy window and gifts complete the scene.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k153",
+    "sha256": "37f3fe4802753785df81df51919a6fb47a5f5c1b1d6a00836d00f608ded3d14f",
+    "verdict": "PASS",
+    "response": "PASS. Drone clearly visible on windowpane. No sewing kit, text, or people. All listed items present and recognizable.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k154",
+    "sha256": "e7c7fdb2f2f3f579dc2ec17671d06600da3f8f8bb83bdc0d0b0fbf88b0259c0b",
+    "verdict": "PASS",
+    "response": "PASS. Tea set clearly visible. No scrapbook, jump rope, or star chart present. No people or text. Decorations irrelevant per instructions.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k155",
+    "sha256": "cc0e77fc145c1331b2ebb3c8d3b9595d36bdcc3a5a2e4ee911437fa291e8b5f5",
+    "verdict": "PASS",
+    "response": "PASS. Two guitars clearly visible in foreground. No people, text, or logos. Gifts are recognizable and distinct. Winter watercolor style consistent.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k156",
+    "sha256": "9dec05715c30828d6388e7b576f4a5cd5fc27163a15850be54fcb713d3ea6a6e",
+    "verdict": "PASS",
+    "response": "PASS. All listed items\u2014basketball, doll, piano\u2014are clearly visible in foreground. No readable text or logos present.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k157",
+    "sha256": "3ed3f7ff25b7ac13220709a2bdb01efe8304b266fde4cd45dcd5ef5fb072af12",
+    "verdict": "PASS",
+    "response": "PASS. All listed items\u2014musical instruments, skateboard, tools\u2014are clearly visible. No people, lettering, or logos present.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k158",
+    "sha256": "c17ec782e69eda79532fdc176e010e5b4e7751828dec16c2874e08219bbb108e",
+    "verdict": "PASS",
+    "response": "PASS. RC helicopter and building blocks clearly visible in foreground. No people or readable text/logo. Snowy window and gifts enhance festive winter scene.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k159",
+    "sha256": "fba1e16fc8fee664a79ae8bacdca14f96e45697cdfe88c7a1270f20f334005fb",
+    "verdict": "PASS",
+    "response": "PASS. Basketball clearly visible in foreground. No people, lettering, or logos. All listed items present and recognizable.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k160",
+    "sha256": "1a288e4995aa8d2cd39f87a43821a5f727ef09e3ef626aa3dce722993b635990",
+    "verdict": "PASS",
+    "response": "PASS. All listed items\u2014star chart, Princess dress, roller skates\u2014are clearly visible in foreground. No people, text, or logos present.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k161",
+    "sha256": "dca56509eb757e0fd569eb23129937488375ee6c6c17418a22d57e88da6cc3d2",
+    "verdict": "PASS",
+    "response": "PASS. Guitar present, no design software or recipe book. No people or readable text. Snowy window and gifts clearly visible.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k162",
+    "sha256": "1c5393dcde3c8290a4cb7b298e654e7a3d02507cc2524bfe4b9fbd2d566b23f0",
+    "verdict": "PASS",
+    "response": "PASS. Drawing supplies (pencils, pens, eraser) clearly visible on paper. No people, text, or logos. Gifts and snowflakes are present.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k163",
+    "sha256": "a91549367f529a199468dc8a914c6ae0749ad92af88421ee633a34a14c980f5d",
+    "verdict": "PASS",
+    "response": "PASS. Dinosaurs, construction toys, and bookcase clearly visible in foreground. No people, lettering, or logos. Snowy window and gifts enhance scene.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k164",
+    "sha256": "e0b69f09201ba9dc20d41b64e426c6d8e64969b374886db95151a9b5477b76e7",
+    "verdict": "PASS",
+    "response": "PASS. Dance shoes clearly visible in foreground. No person, lettering, or logos. Gifts and snowflakes appropriately depicted.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k165",
+    "sha256": "dedf2264f36c5a28589828346907d89a2f22a991c2476a0f1ee05b119d5f3d7e",
+    "verdict": "PASS",
+    "response": "PASS. Riding boots clearly visible in foreground. No horse toys, person, or readable text/logo. Decorations ignored as instructed.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k166",
+    "sha256": "0d19aed924fd0c72f46cc221f91762cf91f9f678209b677e8e1fe1b46ec9a600",
+    "verdict": "PASS",
+    "response": "PASS. Construction toys, dance shoes, and scrapbook clearly visible. No people, text, or logos. Snowy window and gifts are prominent.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k167",
+    "sha256": "6a093308615dd50f62cde0ba4ce06c7a09a089d340551508486331d2f0252bcc",
+    "verdict": "PASS",
+    "response": "PASS. All listed items clearly visible: filament (gift ribbon), gaming console (small box), soccer balls. No people or text.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k168",
+    "sha256": "9eec19c3c28d00b2424553e0ff47405bd3bb932006da9d174f249eff65198f8e",
+    "verdict": "PASS",
+    "response": "PASS. All listed items clearly visible: princess dress, headphones, video games, remote control car. No text or people.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k169",
+    "sha256": "5c110747ee10318543825991226a3374e5b47a0e1a2dc7e894c692384a460dc8",
+    "verdict": "PASS",
+    "response": "PASS. Gifts clearly visible in foreground. No dolls or remote control car. No people, lettering, or logos. Snowy scene meets criteria.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k170",
+    "sha256": "f1c5f75ec9079425c09d20e1cd1840b212a75fc4cf5fd071a3c2910424d7a312",
+    "verdict": "PASS",
+    "response": "PASS. Dance shoes and dinosaurs clearly visible in foreground. No people, text, or logos. Snowy window scene enhances festive winter atmosphere.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k171",
+    "sha256": "adc86351b7b7aed30f7fc791e4923f28b2da6de6bc8f243bccd30ec4da1a1279",
+    "verdict": "PASS",
+    "response": "PASS. All listed items\u2014beads, space toys, and gifts\u2014are clearly visible in foreground. No people, text, or logos present.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k172",
+    "sha256": "828e64528fae380250c7af112933079beb9f483f4516abefc26f27d7a02eb4c7",
+    "verdict": "PASS",
+    "response": "PASS. Piano clearly visible. No art supplies, tracks, or nature guide present. No people or readable text/logo. Snowy scene meets criteria.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k173",
+    "sha256": "94eb09e41f3dda83f9debc0cfccc04c7ceac10695b3095f8621c713b1a3ca63e",
+    "verdict": "PASS",
+    "response": "PASS. Skateboard and tracks clearly visible in foreground. No people, readable text, or logos. Winter watercolor style consistent.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k174",
+    "sha256": "2d51263adb3e64d18ae630acc1af759843dbd04c2fd1d827ed3943f8c6dbdbf6",
+    "verdict": "PASS",
+    "response": "PASS. RC helicopter visible, comic books stacked, no coding kit. No people or readable text/logo. Snowy window background only.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k175",
+    "sha256": "fff92e814dcf2f76313a4817e3a91d9119bc9778bd652566254d494227da7f1f",
+    "verdict": "RETRY",
+    "response": "RETRY: No star chart, tiara, or photo album visible. Gifts and ornaments present, but required items missing or not identifiable as specified.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k176",
+    "sha256": "9a5d51e183f566f144439cf637fa852b40b086f6d844635b58bc934229acb3e7",
+    "verdict": "PASS",
+    "response": "PASS. Comic books clearly visible in foreground with readable lettering and logos. No people or obscured items.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k177",
+    "sha256": "e42ebfd4d8782c33270cddd377f4d2262fba29013807b1cda217b6425a6e033b",
+    "verdict": "PASS",
+    "response": "PASS. All listed items clearly visible: fabric (gift wrap), fairy wand (red candy cane), jewelry making kit (tools, beads), no fishing guide or text/logo.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k178",
+    "sha256": "005277ba141d40027b0b37df82da31613b26eeaa0df3d6069f972856465d8003",
+    "verdict": "PASS",
+    "response": "PASS. All listed items visible in foreground. No people, readable text, or logos. Watercolor style consistent with winter scene.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k179",
+    "sha256": "26d10138583f85033a77830bee17dd57e2fe68151afdc1f73b4402cb77d4d679",
+    "verdict": "RETRY",
+    "response": "RETRY. No fairy wand present. Gifts are clearly visible, but the requested item is missing, violating the requirement.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k180",
+    "sha256": "5af7c19e387d319e7d134c314d8581e16a055b7d270afdc9cf84cff6774f570a",
+    "verdict": "RETRY",
+    "response": "RETRY: No coding kit; scrapbook present but lacks clear, readable lettering or logo as required.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k181",
+    "sha256": "f213e24c90e95a0000c9a8bda1ad2df1f8146c5e1394e7a003f885d47b2580bc",
+    "verdict": "PASS",
+    "response": "PASS. No trampoline, people, or text visible. Gifts clearly in foreground. Snowy window and trees are present without violating rules.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k182",
+    "sha256": "65dbb81489f081319a97631fcf1ec0aec16c67bde387f3b27ec7c8b94adbcd3b",
+    "verdict": "PASS",
+    "response": "PASS. Soccer ball clearly visible in foreground. No people, lettering, or logos. Building blocks and design software not present, but per instruction, only soccer ball required.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k183",
+    "sha256": "9af878595fe9dfc0d06b73f13d646472c71eaca2efab48fef63e4c24c2403f35",
+    "verdict": "PASS",
+    "response": "PASS. Roller skates, flying toys, and gifts clearly visible in foreground. No people, text, or logos. Snowy window and trees enhance festive scene.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k184",
+    "sha256": "bb5142788b2063d232de33f5e9e5adc0361606e7d6b350b4565f05e5a93dacf4",
+    "verdict": "PASS",
+    "response": "PASS. Gifts and books clearly visible in foreground. No people, readable text, or logos. Winter watercolor style consistent.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k185",
+    "sha256": "4ff6f04bc9a2695a7fb512f37eb1cb74bb97fd247c46a0100fd402a992a06171",
+    "verdict": "PASS",
+    "response": "PASS. Robots, speakers, and music player clearly visible. No dollhouse, no people, no text. Snowy foreground with gifts.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k186",
+    "sha256": "3bf851ec759966cc8adbbea2d29defc0ca39623504315e0c3d2b8a72448bcf0d",
+    "verdict": "PASS",
+    "response": "PASS. All listed items clearly visible in foreground: microphone, microscope, binoculars, photo album. No people or readable text.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k187",
+    "sha256": "fad54f3f9a9e26c4704e80c02d3facd4f34d073eab2f33e95a6ef319bb21c2dd",
+    "verdict": "PASS",
+    "response": "PASS. Puzzles clearly visible in foreground. No jewelry making kit, text, or logos. Winter scene meets criteria.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k188",
+    "sha256": "7360efb66177d33b0dcbab7afc615ced2c657c3392521b3410a232444335b928",
+    "verdict": "PASS",
+    "response": "PASS. Riding boots clearly visible in foreground. No sports equipment, person, lettering, or logos. Gifts are recognizable and unobtrusive.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k189",
+    "sha256": "76cf3e461ca4f121625b9f17b9d042cc4b0c97192f4821fd57215fdb4fda14b6",
+    "verdict": "PASS",
+    "response": "PASS. All listed items clearly visible: ballet outfit, Karaoke machine, dinosaurs. No people, readable text, or logos. Snowy foreground enhances clarity.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k190",
+    "sha256": "5a6c797de523a816e2133ef20351b3b99b696feef4317b77765a1f90c14551f1",
+    "verdict": "PASS",
+    "response": "PASS. Photo album and racing track visible in foreground. No people, lettering, or logos. Gifts clearly identifiable. Snowy window scene intact.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k191",
+    "sha256": "026917f3b081ebf11184a545f5317e40c95f5fa4a11e61a7937af9dc6d6bc77b",
+    "verdict": "RETRY",
+    "response": "RETRY. No planetarium visible; only gift boxes and snow-covered window with globe. No person or text.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k192",
+    "sha256": "91fe5deb079bd6afe4357f630eeb1a6ce39c6d5f8548fb860e4c7c721e115a3e",
+    "verdict": "PASS",
+    "response": "PASS. All listed items clearly visible: remote control car, chess set, gifts. No people, text, or logos. Decorations ignored as instructed.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k193",
+    "sha256": "7784811729e8c3a1892a5fb559a36a9157a0d9370beba9d4197fa251aa6937a6",
+    "verdict": "PASS",
+    "response": "PASS. Unicorns clearly visible in foreground. No tech gadgets or person, lettering, or logos. Snowy window and gifts are prominent.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k194",
+    "sha256": "3cd7ccc75f8a169467d05e2bdcc14f0228b7df99bf0dbc73ab6a2fa035f5ed5d",
+    "verdict": "RETRY",
+    "response": "RETRY: No science experiments, coding kit, or comic books visible; only gifts and bottles. No readable text or logos present.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k195",
+    "sha256": "0141520468f71ff58627840ffd871807328b4edcf48ed9d84e4f161440e4fd8a",
+    "verdict": "PASS",
+    "response": "PASS. Gifts clearly visible in foreground. Filament and fishing rod present. No people, text, or logos. Winter watercolor style consistent.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k196",
+    "sha256": "8a68837850445f691aa48b3fed6ce7433a4b19a22a58cf2f39ce80fc25dafd97",
+    "verdict": "RETRY",
+    "response": "RETRY. No tracks visible in foreground. Gifts are present, but requested element (tracks) is absent. No people or text.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k197",
+    "sha256": "a265bcfc95df811b95a50af6268b6a8bcc4139a0f11a5b139741e29ad687fd78",
+    "verdict": "PASS",
+    "response": "PASS. Tea set clearly visible in foreground. No missing items, no person or text. Snowy window and gifts are present, but only tea set is required.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k198",
+    "sha256": "ee223007f82fc4af61439e0637f534812dc0a763dbc8fc062d432093d335e7e4",
+    "verdict": "PASS",
+    "response": "PASS. Princess dress, camping gear visible. No tools, no people, no text. Snowy window and gifts clearly depicted.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k199",
+    "sha256": "fd475d8f5df2823165fd7a8ca10173e542726ec127ef7785411ab53874f120a1",
+    "verdict": "PASS",
+    "response": "PASS. Lego set and easel clearly visible in foreground. No people, readable text, or logos. Snowy window and gifts enhance festive winter scene.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  {
+    "id": "k200",
+    "sha256": "269bb966c2d728257c1d2786a5c5b52e8f56620eabc76371ce500e98a5f59b7c",
+    "verdict": "PASS",
+    "response": "PASS. Superhero action figures visible. No 3D printer or star chart. No readable text or logos. Winter watercolor style consistent.",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  }
+]
